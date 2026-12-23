@@ -119,5 +119,8 @@ def route_prompt(prompt: str) -> RouteDecision:
 
     return router_llm.invoke(messages)
 ```
+**Example:**
+
+![](https://github.com/sr-comp/Multi-Skill-Agent/blob/main/Multi-Skill-Agent.png)
 **Note: Artificial intelligence was used to create this project.**
    

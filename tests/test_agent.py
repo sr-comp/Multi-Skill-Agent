@@ -1,9 +1,8 @@
 
 import pytest
 
-import agent.graph as graph_module
-from agent.schemas import RouteDecision
-
+import i4twins.agent.graph as graph_module
+from i4twins.agent.schemas import RouteDecision
 
 def run_agent(prompt):
     return graph_module.agent.invoke({

@@ -1,9 +1,9 @@
 from langgraph.graph import StateGraph, START, END
 from langgraph.types import Send
 
-from agent.state import AgentState
-from agent.router import route_prompt
-from agent.skills import (
+from i4twins.agent.state import AgentState
+from i4twins.agent.router import route_prompt
+from i4twins.agent.skills import (
     summarize,
     translate,
     calculate,

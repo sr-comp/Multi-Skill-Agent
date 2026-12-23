@@ -3,7 +3,7 @@ import os
 from dotenv import load_dotenv
 from langchain_google_genai import ChatGoogleGenerativeAI
 
-from agent.schemas import RouteDecision
+from i4twins.agent.schemas import RouteDecision
 
 
 # Load environment variables

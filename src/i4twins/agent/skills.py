@@ -1,7 +1,7 @@
 import re
 from simpleeval import simple_eval
 
-from agent.router import llm
+from i4twins.agent.router import llm
 
 
 def summarize(prompt: str) -> str:

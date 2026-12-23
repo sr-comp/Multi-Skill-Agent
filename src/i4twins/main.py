@@ -1,4 +1,4 @@
-from agent.graph import agent
+from i4twins.agent.graph import agent
 
 while True:
 

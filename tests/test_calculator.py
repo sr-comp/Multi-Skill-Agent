@@ -1,7 +1,7 @@
 
 import pytest
 
-from agent.skills import calculate, extract_expression
+from i4twins.agent.skills import calculate, extract_expression
 
 
 def test_basic_addition():

@@ -1,8 +1,8 @@
 
 import pytest
 
-from agent.schemas import RouteDecision
-from agent.router import route_prompt
+from i4twins.agent.schemas import RouteDecision
+from i4twins.agent.router import route_prompt
 
 
 @pytest.mark.parametrize(
@@ -60,7 +60,7 @@ def test_persian_prompt_routing(monkeypatch):
     )
 
     monkeypatch.setattr(
-        "agent.router.router_llm.invoke",
+        "i4twins.agent.router.router_llm.invoke",
         lambda messages: expected
     )
 
@@ -77,7 +77,7 @@ def test_english_prompt_routing(monkeypatch):
     )
 
     monkeypatch.setattr(
-        "agent.router.router_llm.invoke",
+        "i4twins.agent.router.router_llm.invoke",
         lambda messages: expected
     )
 
